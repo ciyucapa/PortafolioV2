@@ -1,0 +1,13 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f9fafb;
+  font-family: system-ui;
+}
+
+section {
+  max-width: 1000px;
+  margin: auto;
+}
