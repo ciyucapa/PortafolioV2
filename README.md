@@ -1,75 +1,66 @@
-# React + TypeScript + Vite
+# 🚀 Portafolio - Cindy Cáceres
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bienvenido a mi portafolio como desarrolladora Frontend 👩‍💻  
+Aquí muestro proyectos enfocados en **resolver problemas reales**, especialmente en el sector gastronómico.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🧑‍💻 Sobre mí
 
-## React Compiler
+Soy desarrolladora Frontend especializada en:
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- ⚛️ React / React Native  
+- 🔥 Firebase  
+- 🧠 TypeScript  
+- 🎨 UI/UX enfocada en experiencia de usuario  
 
-Note: This will impact Vite dev & build performances.
+Me enfoco en crear aplicaciones útiles para negocios reales, como cálculo de costos, gestión de productos y optimización de precios.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Proyectos destacados
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 🥐 App de Costos de Recetas
+Aplicación para calcular costos, margen de ganancia e IVA en productos gastronómicos.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+**Tecnologías:**
+- React Native  
+- Firebase  
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### 🍔 Calculadora de Precios Panadería
+Herramienta para definir precios de venta basados en costos y margen.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+**Tecnologías:**
+- React  
+- TypeScript  
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+
+### 📦 Sistema de Inventario
+Sistema para gestionar productos, stock y pedidos en pequeños negocios.
+
+**Tecnologías:**
+- React  
+- Firebase  
+
+---
+
+## 🛠️ Tecnologías utilizadas
+
+- React  
+- React Native  
+- TypeScript  
+- Firebase  
+- Vite  
+- Git & GitHub  
+
+---
+
+## 📦 Instalación y uso
+
+Clona el repositorio:
+
+```bash
+git clone https://github.com/ciyucapa/PortafolioV2.git
